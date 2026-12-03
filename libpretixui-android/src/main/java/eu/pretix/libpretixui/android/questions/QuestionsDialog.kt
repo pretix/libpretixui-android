@@ -787,7 +787,7 @@ class QuestionsDialog(
             throw QuestionInvalid(R.string.question_input_invalid)
         } else {
             try {
-                question.cleanAnswer(answer, question.options!!, allAnswersAreOptional)
+                answer = question.cleanAnswer(answer, question.options!!, allAnswersAreOptional)
             } catch (e: QuestionLike.ValidationException) {
                 throw QuestionInvalid(R.string.question_input_invalid)
             }
