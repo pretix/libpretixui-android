@@ -14,7 +14,7 @@
     <string name="setup_grant_camera_permission">Conceder permiso a la cámara</string>
     <string name="setup_progress">Inicializando dispositivo…</string>
     <string name="setup_tutorial">Para empezar, debe crear un nuevo dispositivo en la sección dispositivos de la cuenta del organizador en el backend de pretix. Una vez registrado, aparecerá un código QR de configuración que deberá escanear.</string>
-    <string name="yes">Si</string>
+    <string name="yes">Sí</string>
     <string name="no">No</string>
     <string name="cancel">Cancelar</string>
     <string name="copy">Copiar anterior</string>
@@ -27,7 +27,7 @@
     <string name="camera_back">Cámara trasera</string>
     <string name="camera_front">Cámara frontal</string>
     <string name="camera_usb">Seleccionar cámara USB</string>
-    <string name="datetime_format">%1$td-%1$tm-%1$tY- %1$tH:%1$tM</string>
+    <string name="datetime_format">%1$td/%1$tm/%1$tY %1$tH:%1$tM</string>
     <string name="date_format">%1$td-%1$tm-%1$tY</string>
     <string name="time_format">%1$tH:%1$tM</string>
     <string name="android_permission_required">Inténtelo de nuevo tras conceder el permiso de sistema necesario.</string>
